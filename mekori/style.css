@@ -1,0 +1,328 @@
+* {
+    border: 0;
+    padding: 0;
+    box-sizing: 0;
+    border-color: aqua;
+}
+
+.garzen{
+    background-image: url(axe.png);
+    z-index: 1000;
+}
+
+#body {
+    display: grid;
+    grid-template-columns: repeat(100, 46px);
+    grid-template-rows: repeat(30, 46px);
+
+}
+
+.AllElemnts:hover {
+    border: 0.2px solid black;
+}
+
+.sky {
+    background-color: rgb(125, 217, 230);
+}
+
+.tafrit .menu{
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 15px;
+    position: absolute;
+
+    z-index: 1000;
+    color: #333;
+    padding: 40px;
+    background-image: url('	https://guileless-pegasus-d698c6.netlify.app/imgs/menu-background.jpg');
+}
+
+/* הגזע של העץ */
+.wood {
+    background-image: url('https://guileless-pegasus-d698c6.netlify.app/blocks/oak-log.webp');
+    background-size: cover;
+}
+
+/* העלים של העץ */
+.leaves {
+    background-image: url('https://guileless-pegasus-d698c6.netlify.app/blocks/oak-leaves.webp');
+    background-size: cover;
+}
+
+/* האדמה עם הדשא */
+.soil {
+    background-image: url('https://guileless-pegasus-d698c6.netlify.app/blocks/grass.webp');
+}
+
+/* אדמה */
+.sand {
+    background-image: url('https://guileless-pegasus-d698c6.netlify.app/blocks/dirt.webp');
+}
+
+/* אבן צבע אפור בהיר */
+.stone {
+    background-image: url('	https://guileless-pegasus-d698c6.netlify.app/blocks/stone.webp');
+}
+
+/* ברזל צבע שחור/אפור */
+.iron {
+    background-image: url('	https://guileless-pegasus-d698c6.netlify.app/blocks/bedrock.webp');
+}
+
+/* .white-block {
+    background-image: none important;
+    border: 1px solid #ddd;
+} */
+
+.transparent {
+    background-color: white !important;
+    background-image: none !important;
+    opacity: 1 !important;
+}
+
+
+
+
+.tails {
+    position: absolute;
+    top: -2rem;
+    right: 0;
+    display: flex;
+    gap: 1rem;
+    /* height: 0.0001rem; */
+    /* background-color: black; */
+    /* display: grid;
+    justify-content: right; */
+    /* align-items: center; */
+    /* gap: 5px; */
+}
+
+.tails div {
+
+    height: 4rem;
+    width: 4rem;
+    background-color: white;
+    border-color: aqua;
+    border: 5px solid rgb(229, 175, 220);
+    margin-top: 10%;
+    z-index: 1;
+}
+
+
+
+
+.new-world {
+    /* padding: 10px; */
+    background-color: gray;
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 15px;
+    /* align-items: center; */
+    position: absolute;
+}
+
+
+/* .game-footer .tails {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    border-radius: 8px;
+    z-index: 100;
+}  */
+
+.game-footer .tool-option {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.tool-option:hover {
+    border-color: yellow;
+}
+
+.game-footer {
+    /* bottom: 0; */
+    /* left: 0; */
+    width: 100%;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* gap: 20px; */
+    /* padding: 10px 0; */
+    z-index: 1000;
+}
+
+
+.tails,
+.tools {
+    position: fixed;
+    z-index: 1000;
+}
+#tools-container{
+    background-color: black;
+}
+
+.game-footer .tails div,
+.tool {
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    /* cursor: pointer; */
+    /* background-size: cover; */
+}
+
+.tool:hover,
+.tails div:hover {
+    border-color: yellow;
+}
+
+#reset {
+    background-color: rgb(156, 182, 139);
+    color: white;
+    padding: 10px;
+    margin: 5px;
+
+    /* border: 3px solid yellow; */
+}
+
+#reset:hover {
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border: 3px solid yellow;
+}
+
+#status {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: white;
+    padding: 10px;
+    border: 2px solid black;
+    z-index: 1000;
+}
+
+
+
+
+
+
+
+
+
+
+
+#tools-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  height: 20vh;
+  position: relative;
+  width: 100%;
+}
+
+#items {
+  padding: 2rem;
+  border-radius: 5px;
+  background-color: rgb(68, 68, 68);
+  background-image: url("button.png");
+  display: none;
+  grid-template-columns: repeat(5, 75px);
+  grid-template-rows: repeat(4, 75px);
+  gap: 20px;
+  position: absolute;
+}
+
+.fraction {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 25;
+  gap: var(--gap);
+}
+
+.fraction > * {
+  background-size: cover;
+}
+
+.fraction > *:hover {
+  border: 2px solid white;
+}
+
+.sky {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(156, 233, 233);
+}
+
+.ground {
+  width: 100%;
+  height: 100%;
+  --gap: 2px;
+}
+
+#tools {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  background-image: url(../assets/box.png);
+  background-size: cover;
+}
+
+#tools > * {
+    
+  width: 60px;
+  height: 60px;
+  background-color: rgb(68, 68, 68);
+  border-radius: 10px;
+}
+
+#tools > *:hover {
+  border: 1px solid white;
+}
+
+/* #tools-container {
+  flex-grow: 11;
+} */
+
+#axe {
+  background-image: url(axe.png);
+  background-size: cover;
+}
+
+#shovel {
+  background-image: url(shovel.png);
+  background-size: cover;
+}
+
+#pickaxe {
+  background-image: url(pickaxe.png);
+  background-size: cover;
+}
+
+#sword {
+  background-image: url(shears.webp);
+  background-size: cover;
+}
+
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-image: url(box.png);
+  background-size: cover;
+}

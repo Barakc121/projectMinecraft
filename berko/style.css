@@ -1,0 +1,62 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.body-container {
+    display: grid;
+    grid-template-columns: repeat(40, 1fr);
+    grid-template-rows: repeat(25, 1fr);
+    height: 80vh;
+    background-color: #87ceeb;
+}
+
+.sky { background-color: #87ceeb; }
+.grass1 { background-image: url("./grass1.png"); }
+.soil1 { background-image: url("./soil1.png"); }
+.stone1 { background-image: url("./Stone1.jpg"); }
+.wood1 { background-image: url("./wood1.png"); }
+.leaves1 { background-image: url("./leaves1.png"); }
+.gold { background-image: url("./gold.png"); }
+.diamond { background-image: url("./diamond.png"); }
+.coal { background-image: url("./coal.png"); }
+.redstone { background-image: url("./redstone.jpeg"); }
+
+.tools-box {
+    height: 20vh;
+    background-color: #333;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+.tools { display: flex; gap: 10px; }
+
+.tool, .box {
+    width: 60px;
+    height: 60px;
+    background-color: #555;
+    border: 2px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.box { background-image: url('./box.png'); width: 80px; height: 80px; }
+.axe { background-image: url('./axe.png'); }
+.shovel { background-image: url('./shovel.png'); }
+.pickaxe { background-image: url('./pickaxe.png'); }
+.sword { background-image: url('./sword.png'); }
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #777;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
